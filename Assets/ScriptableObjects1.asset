@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4a679b290a4af1a46b68a5aa9a71f152, type: 3}
+  m_Name: ScriptableObjects1
+  m_EditorClassIdentifier: 
+  itemName: Dragon Sword
+  itemDescription: 
+  itemSellPrice: 0
+  itemSprite: {fileID: 6771556217244332346, guid: 3759067ebff9f6943b97ce3eff179734, type: 3}
